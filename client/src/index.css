@@ -1,0 +1,594 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(0 0% 100%);
+  --card: hsl(180, 6.6667%, 97.0588%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(203.8863, 88.2845%, 53.1373%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(210, 25%, 7.8431%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(240, 1.9608%, 90%);
+  --muted-foreground: hsl(210, 25%, 7.8431%);
+  --accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --accent-foreground: hsl(203.8863, 88.2845%, 53.1373%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(201.4286, 30.4348%, 90.9804%);
+  --input: hsl(200, 23.0769%, 97.4510%);
+  --ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --chart-1: hsl(203.8863, 88.2845%, 53.1373%);
+  --chart-2: hsl(159.7826, 100%, 36.0784%);
+  --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  --sidebar: hsl(180, 6.6667%, 97.0588%);
+  --sidebar-foreground: hsl(210, 25%, 7.8431%);
+  --sidebar-primary: hsl(203.8863, 88.2845%, 53.1373%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --sidebar-accent-foreground: hsl(203.8863, 88.2845%, 53.1373%);
+  --sidebar-border: hsl(205.0000, 25.0000%, 90.5882%);
+  --sidebar-ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --font-sans: Open Sans, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 1.3rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  
+  /* Galaxy specific colors */
+  --galaxy-bg-primary: hsl(242, 54%, 24%);
+  --galaxy-bg-secondary: hsl(232, 53%, 11%);
+  --galaxy-bg-tertiary: hsl(229, 46%, 6%);
+  --galaxy-bg-dark: hsl(220, 46%, 3%);
+  --galaxy-text: hsl(240, 14%, 91%);
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(200, 6.6667%, 91.1765%);
+  --card: hsl(228, 9.8039%, 10%);
+  --card-foreground: hsl(0 0% 85.0980%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(200, 6.6667%, 91.1765%);
+  --primary: hsl(203.7736, 87.6033%, 52.5490%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(195.0000, 15.3846%, 94.9020%);
+  --secondary-foreground: hsl(210, 25%, 7.8431%);
+  --muted: hsl(0 0% 9.4118%);
+  --muted-foreground: hsl(210, 3.3898%, 46.2745%);
+  --accent: hsl(205.7143, 70%, 7.8431%);
+  --accent-foreground: hsl(203.7736, 87.6033%, 52.5490%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(210, 5.2632%, 14.9020%);
+  --input: hsl(207.6923, 27.6596%, 18.4314%);
+  --ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --chart-1: hsl(203.8863, 88.2845%, 53.1373%);
+  --chart-2: hsl(159.7826, 100%, 36.0784%);
+  --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  --sidebar: hsl(228, 9.8039%, 10%);
+  --sidebar-foreground: hsl(0 0% 85.0980%);
+  --sidebar-primary: hsl(202.8169, 89.1213%, 53.1373%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(205.7143, 70%, 7.8431%);
+  --sidebar-accent-foreground: hsl(203.7736, 87.6033%, 52.5490%);
+  --sidebar-border: hsl(205.7143, 15.7895%, 26.0784%);
+  --sidebar-ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --font-sans: Open Sans, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 1.3rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Galaxy specific styles */
+.galaxy-background {
+  background: radial-gradient(1200px 800px at 70% 20%, var(--galaxy-bg-primary) 0%, var(--galaxy-bg-secondary) 40%, var(--galaxy-bg-tertiary) 70%, var(--galaxy-bg-dark) 100%);
+  color: var(--galaxy-text);
+  overflow: hidden;
+  min-height: 100vh;
+  position: relative;
+}
+
+.galaxy-canvas-container {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.galaxy-login-overlay {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.constellation-form {
+  background: rgba(0, 0, 0, 0.015);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(255, 255, 255, 0.005);
+  border-radius: 32px;
+  padding: 3.5rem;
+  box-shadow: 
+    0 0 150px rgba(138, 43, 226, 0.04),
+    0 0 220px rgba(123, 104, 238, 0.03),
+    inset 0 1px 0 rgba(255, 255, 255, 0.005);
+  animation: gentle-float 12s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 500px;
+}
+
+.constellation-form::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    rgba(138, 43, 226, 0.1),
+    transparent,
+    rgba(123, 104, 238, 0.1),
+    transparent
+  );
+  animation: rotate-border 8s linear infinite;
+  z-index: -1;
+}
+
+.constellation-form::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 28px;
+  z-index: -1;
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+    box-shadow: 
+      0 0 80px rgba(138, 43, 226, 0.15),
+      0 0 120px rgba(123, 104, 238, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  50% {
+    transform: translateY(-8px);
+    box-shadow: 
+      0 0 100px rgba(138, 43, 226, 0.25),
+      0 0 140px rgba(123, 104, 238, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+}
+
+@keyframes rotate-border {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.nebula-input {
+  background: rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(138, 43, 226, 0.15);
+  color: var(--galaxy-text);
+  border-radius: 15px;
+  padding: 16px 20px;
+  transition: all 0.4s ease;
+  backdrop-filter: blur(3px);
+  position: relative;
+  overflow: hidden;
+}
+
+.nebula-input:focus {
+  border-color: rgba(138, 43, 226, 0.4);
+  background: rgba(0, 0, 0, 0.15);
+  box-shadow: 
+    0 0 40px rgba(138, 43, 226, 0.2),
+    0 0 80px rgba(123, 104, 238, 0.15),
+    inset 0 0 25px rgba(138, 43, 226, 0.03);
+  outline: none;
+  transform: scale(1.01);
+}
+
+.nebula-input::placeholder {
+  color: rgba(233, 233, 241, 0.6);
+}
+
+.cosmic-button {
+  background: linear-gradient(45deg, rgba(138, 43, 226, 0.3), rgba(123, 104, 238, 0.3));
+  border: 1px solid rgba(138, 43, 226, 0.2);
+  color: white;
+  padding: 18px 36px;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  backdrop-filter: blur(5px);
+}
+
+.cosmic-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+  transition: all 0.6s ease;
+  transform: translate(-50%, -50%);
+}
+
+.cosmic-button:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: linear-gradient(45deg, rgba(138, 43, 226, 0.6), rgba(123, 104, 238, 0.6));
+  box-shadow: 
+    0 20px 50px rgba(138, 43, 226, 0.2),
+    0 0 80px rgba(138, 43, 226, 0.3),
+    0 0 120px rgba(123, 104, 238, 0.15);
+}
+
+.cosmic-button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.cosmic-button:active {
+  transform: translateY(0);
+}
+
+.stellar-loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid #fff;
+  border-radius: 50%;
+  animation: stellar-spin 1s linear infinite;
+}
+
+@keyframes stellar-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.aurora-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, rgba(138, 43, 226, 0.9), rgba(123, 104, 238, 0.9));
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 1000;
+  animation: aurora-slide-in 0.5s ease-out;
+}
+
+.aurora-notification.success {
+  background: linear-gradient(135deg, rgba(46, 125, 50, 0.9), rgba(76, 175, 80, 0.9));
+}
+
+.aurora-notification.error {
+  background: linear-gradient(135deg, rgba(198, 40, 40, 0.9), rgba(244, 67, 54, 0.9));
+}
+
+@keyframes aurora-slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.cosmic-cursor-trail {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  width: 6px;
+  height: 6px;
+  background: radial-gradient(circle, rgba(138, 43, 226, 0.8) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: fade-out 1s ease-out forwards;
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+.constellation-points {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.constellation-point {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(138, 43, 226, 0.8);
+  border-radius: 50%;
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.gravity-well {
+  position: relative;
+}
+
+.gravity-well::before {
+  content: '';
+  position: absolute;
+  inset: -20px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(138, 43, 226, 0.1) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.gravity-well:focus-within::before,
+.gravity-well:hover::before {
+  opacity: 1;
+  animation: gravity-pulse 2s ease-in-out infinite;
+}
+
+@keyframes gravity-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.wormhole-effect {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  border: 3px solid rgba(138, 43, 226, 0.6);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  z-index: 1000;
+}
+
+.wormhole-effect.active {
+  animation: wormhole-expand 1s ease-out;
+}
+
+@keyframes wormhole-expand {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0);
+  }
+  50% {
+    opacity: 0.8;
+    border-width: 6px;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(20);
+    border-width: 1px;
+  }
+}
+
+.quantum-encryption {
+  position: relative;
+  overflow: hidden;
+}
+
+.quantum-encryption::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(138, 43, 226, 0.3),
+    transparent
+  );
+  animation: quantum-scan 2s ease-in-out infinite;
+}
+
+@keyframes quantum-scan {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.server-status-indicator {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.08);
+  padding: 12px 20px;
+  border-radius: 30px;
+  backdrop-filter: blur(3px);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.server-status-indicator:hover {
+  background: rgba(0, 0, 0, 0.15);
+  transform: scale(1.03);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+.status-dot.warning { background: #fbbf24; }
+.status-dot.error { background: #f87171; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* 4K ready responsive design */
+@media (min-width: 3840px) {
+  .constellation-form {
+    padding: 4rem;
+    border-radius: 30px;
+    transform: scale(1.2);
+  }
+  
+  .nebula-input {
+    padding: 18px 24px;
+    font-size: 1.2rem;
+  }
+  
+  .cosmic-button {
+    padding: 20px 40px;
+    font-size: 1.1rem;
+  }
+}
+
+/* High contrast mode for accessibility */
+@media (prefers-contrast: high) {
+  .galaxy-background {
+    background: #000;
+  }
+  
+  .constellation-form {
+    background: rgba(0, 0, 0, 0.9);
+    border-color: #fff;
+  }
+  
+  .nebula-input {
+    border-color: #fff;
+    background: #000;
+  }
+}
+
+/* Enhanced galaxy integration effects */
+.nebula-glow {
+  position: relative;
+}
+
+.nebula-glow::before {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  background: radial-gradient(circle at center, rgba(138, 43, 226, 0.1) 0%, transparent 70%);
+  border-radius: 20px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.nebula-glow:hover::before,
+.nebula-glow:focus-within::before {
+  opacity: 1;
+}
+
+/* Form field enhancement */
+.stellar-field {
+  position: relative;
+  overflow: visible;
+}
+
+.stellar-field::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(138, 43, 226, 0.1) 50%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  border-radius: 12px;
+}
+
+.stellar-field:focus-within::after {
+  opacity: 1;
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .constellation-form,
+  .cosmic-button,
+  .stellar-loading,
+  .constellation-point {
+    animation: none;
+  }
+  
+  .constellation-form::before {
+    animation: none;
+  }
+  
+  .gentle-float {
+    animation: none;
+  }
+}
